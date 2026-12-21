@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+backend/environment*/
+backend/data/
+.pytest_cache/
+.DS_Store
+1NPDPRO5.DOC
