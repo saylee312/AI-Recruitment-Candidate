@@ -8,7 +8,7 @@ export async function render(view) {
   view.innerHTML = `
     <div class="page-h"><div><h1 style="font-family:var(--serif);font-weight:400;font-size:34px">Candidates</h1><p>Resumes are parsed into structured profiles, skills are normalised against a taxonomy, and every profile is embedded into the vector database for semantic search.</p></div>
       <div class="row"><button class="btn" id="paste">${icon('file')} Paste profile</button></div></div>
-    <div class="drop" id="drop" tabindex="0" role="button" aria-label="Upload resumes"><div class="ill">${icon('upload')}</div><b>Drop resumes here or click to browse</b><div class="sub">PDF, DOCX, TXT · up to 50 files · identical resume text is skipped; names and emails may match</div><input type="file" id="file" multiple accept=".pdf,.docx,.txt,.md" hidden></div>
+    <div class="drop" id="drop" tabindex="0" role="button" aria-label="Upload resumes"><div class="ill">${icon('upload')}</div><b>Drop resumes here or click to browse</b><div class="sub">PDF, DOCX, TXT, MD · up to 50 files · identical resume text is skipped; names and emails may match</div><input type="file" id="file" multiple accept=".pdf,.docx,.txt,.md" hidden></div>
     <div id="upl" style="margin:12px 0"></div>
     <div class="card" style="margin-top:20px">
       <div class="row spread wrap" style="padding:14px 18px;border-bottom:1px solid var(--line);gap:12px">
